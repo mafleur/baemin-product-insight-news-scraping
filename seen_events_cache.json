@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-30",
   "skip_urls": {
     "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#preference-picker": {
       "reason": "dup of 79375bf9 (동일 릴리스 항목 기수집)",
@@ -8,30 +8,6 @@
     "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#multiple-replacement-options": {
       "reason": "dup of f4e5f913 (동일 릴리스 항목 기수집)",
       "added": "2026-09-07"
-    },
-    "https://www.gopuff.com/newsroom/company-news/gopuff-expands-private-label-assortment-and-introduces-first-ever-seasonal-product-lineup": {
-      "reason": "dup of 44d9d985 (Gopuff 가을 PB 라인업 동일 발표)",
-      "added": "2026-08-31"
-    },
-    "https://ceo.baemin.com/notice/14657": {
-      "reason": "dup of 0d92055a (배민 바쁨상태 전국 오픈 동일 공지)",
-      "added": "2026-08-31"
-    },
-    "https://www.scmp.com/tech/big-tech/article/3365595/meituan-snaps-losing-streak-profitable-june-quarter-though-douyin-threat-looms": {
-      "reason": "rule-excluded (GLOBAL 단순 손익 보고)",
-      "added": "2026-08-31"
-    },
-    "https://news.aibase.com/news/30367": {
-      "reason": "rule-excluded (Meituan 배달 비주력 AI 전환 기사)",
-      "added": "2026-08-31"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#spend-limit-approval-requests": {
-      "reason": "rule-excluded (daily-cap: 파트너 공지)",
-      "added": "2026-08-31"
-    },
-    "https://wowtale.net/2026/08/27/263536/": {
-      "reason": "rule-excluded (제3자 핀테크 선정산 금융지원)",
-      "added": "2026-08-31"
     },
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=86566": {
       "reason": "dup of joongangenews 543963 (동일 버그바운티 발표 타 매체)",
@@ -1456,6 +1432,18 @@
     "https://www.retail-insight-network.com/newsletters/south-korea-fines-coupang-won300-8bn": {
       "reason": "rule-excluded (cutoff 밖 (2026-11-09))",
       "added": "2026-11-26"
+    },
+    "https://www.caixinglobal.com/2026-11-28/meituan-returns-to-profit-as-food-delivery-subsidy-competition-eases-102509465.html": {
+      "reason": "rule-excluded (해외 단순 손익 보고)",
+      "added": "2026-11-30"
+    },
+    "https://www.ddaily.co.kr/page/view/2026112614460531646": {
+      "reason": "rule-excluded (라이더 정산 MOU 추진 단계·상생 금융지원 프레이밍)",
+      "added": "2026-11-30"
+    },
+    "https://newsroom.justeattakeaway.com/en-GB/274890-just-eat-drops-gaming-controller-with-a-cheat-button-so-gamers-can-order-food-mid-game/": {
+      "reason": "rule-excluded (마케팅·경품 캠페인)",
+      "added": "2026-11-30"
     }
   },
   "stale_events": [
