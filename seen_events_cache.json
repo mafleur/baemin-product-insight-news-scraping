@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "skip_urls": {
     "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#preference-picker": {
       "reason": "dup of 79375bf9 (동일 릴리스 항목 기수집)",
@@ -8,58 +8,6 @@
     "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#multiple-replacement-options": {
       "reason": "dup of f4e5f913 (동일 릴리스 항목 기수집)",
       "added": "2026-09-07"
-    },
-    "https://www.thefairnews.co.kr/news/articleView.html?idxno=86566": {
-      "reason": "dup of joongangenews 543963 (동일 버그바운티 발표 타 매체)",
-      "added": "2026-09-01"
-    },
-    "https://www.ftoday.co.kr/news/articleView.html?idxno=364231": {
-      "reason": "dup of sateconomy 1065595225356424 (배민 생활플랫폼 커머스 동일 스토리라인)",
-      "added": "2026-09-01"
-    },
-    "https://www.betanews.net/article/view/beta202608310053": {
-      "reason": "dup of hankyung 202608312812g (컬리N마트 1주년 동일 발표)",
-      "added": "2026-09-01"
-    },
-    "https://www.hankyung.com/article/2026083146281": {
-      "reason": "dup of 3f919b2b (컬리 상반기 실적·네이버 협업 재보도)",
-      "added": "2026-09-01"
-    },
-    "https://www.dt.co.kr/article/12078671": {
-      "reason": "dup of EXCLUDED (사용자 제외 사건(신한 땡겨요 대출)의 재보도)",
-      "added": "2026-09-01"
-    },
-    "https://www.rte.ie/news/business/2026/0827/1589398-delivery-hero-quarterly-results/": {
-      "reason": "dup of 489ba6b9 (DH 2026 가이던스 상향 동일 발표)",
-      "added": "2026-09-01"
-    },
-    "https://www.nikkei.com/article/DGXZQOCC188A80Y6A810C2000000/": {
-      "reason": "dup of 091cfd1e (데마에칸 시부야 자율주행로봇 실증 동일 건)",
-      "added": "2026-09-01"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#coupons-savings-and-transaction-history-storefront-pro-5": {
-      "reason": "daily-cap: 파트너 공지",
-      "added": "2026-09-01"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#creatives-design-controls-for-content-page-and-homepage-customization-storefront-pro-5": {
-      "reason": "daily-cap: 파트너 공지",
-      "added": "2026-09-01"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#digital-flyer-localization-storefront-pro-5": {
-      "reason": "daily-cap: 파트너 공지",
-      "added": "2026-09-01"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#updated-delivery-orders-and-pickup-orders-pages-in-instacart-platform-portal": {
-      "reason": "daily-cap: 파트너 공지",
-      "added": "2026-09-01"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#live-preview-on-content-pages-and-custom-homepages-storefront-pro-5": {
-      "reason": "daily-cap: 파트너 공지",
-      "added": "2026-09-01"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#featured-collections-in-instacart-platform-portal-storefront-pro-5": {
-      "reason": "daily-cap: 파트너 공지",
-      "added": "2026-09-01"
     },
     "https://www.asiatoday.co.kr/kn/view.php?key=20260831010010645": {
       "reason": "dup of a249e64b (배민 버그바운티 포상금 2배 확대 동일 사건)",
@@ -1444,6 +1392,42 @@
     "https://newsroom.justeattakeaway.com/en-GB/274890-just-eat-drops-gaming-controller-with-a-cheat-button-so-gamers-can-order-food-mid-game/": {
       "reason": "rule-excluded (마케팅·경품 캠페인)",
       "added": "2026-11-30"
+    },
+    "https://zdnet.co.kr/view/?no=20261124100410": {
+      "reason": "dup of 799fc458 (배민애즈 공개 동일 발표)",
+      "added": "2026-12-01"
+    },
+    "https://view.asiae.co.kr/article/2026111709394920861": {
+      "reason": "dup of 9733fa8c (배민 리뷰 정책 개편 동일 사건)",
+      "added": "2026-12-01"
+    },
+    "https://exame.com/inteligencia-artificial/exclusivo-a-aposta-do-ifood-para-levar-ia-a-gestao-de-quase-80-mil-restaurantes/": {
+      "reason": "dup of e053aae9 (iFood 토칸 단계적 확대 후속)",
+      "added": "2026-12-01"
+    },
+    "https://www.techm.kr/news/articleView.html?idxno=157911": {
+      "reason": "rule-excluded (프로모션 중심·딜리 D2D는 e8c43d8d 기수집)",
+      "added": "2026-12-01"
+    },
+    "https://www.scmp.com/tech/big-tech/article/3376041/meituan-logs-second-straight-quarterly-profit-it-fends-alibaba-jd-instant-retail": {
+      "reason": "rule-excluded (해외 단순 손익)",
+      "added": "2026-12-01"
+    },
+    "https://newsroom.justeattakeaway.com/en-GB/276303-robots-and-drones-incoming-just-eat-reveals-the-future-of-rapid-delivery-growth/": {
+      "reason": "rule-excluded (로봇·드론 메이저 아님(설문 리포트·입법 촉구))",
+      "added": "2026-12-01"
+    },
+    "https://www.medianama.com/2026/11/223-shadowfax-acquires-wefast-deliveries/": {
+      "reason": "rule-excluded (3PL 물류 M&A·배달 관련성 간접)",
+      "added": "2026-12-01"
+    },
+    "https://finance.yahoo.com/news/uber-secures-87-delivery-hero-145957501.html": {
+      "reason": "rule-excluded (Uber-DH 공개매수 결과·결정적 진전 아님)",
+      "added": "2026-12-01"
+    },
+    "https://www.tradingview.com/news/tradingview:7a22e4c656ef2:0-weekly-recap-uber-secures-87-13-of-delivery-hero-and-sells-14-markets/": {
+      "reason": "rule-excluded (Uber-DH SSW 기존 판정 스토리라인)",
+      "added": "2026-12-01"
     }
   },
   "stale_events": [
