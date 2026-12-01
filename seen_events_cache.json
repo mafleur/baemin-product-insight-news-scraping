@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "skip_urls": {
     "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#preference-picker": {
       "reason": "dup of 79375bf9 (동일 릴리스 항목 기수집)",
@@ -8,34 +8,6 @@
     "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#multiple-replacement-options": {
       "reason": "dup of f4e5f913 (동일 릴리스 항목 기수집)",
       "added": "2026-09-07"
-    },
-    "https://www.asiatoday.co.kr/kn/view.php?key=20260831010010645": {
-      "reason": "dup of a249e64b (배민 버그바운티 포상금 2배 확대 동일 사건)",
-      "added": "2026-09-02"
-    },
-    "https://robotstart.info/article/2026/08/24/382311.html": {
-      "reason": "dup of 091cfd1e (데마에칸 시부야 사사즈카 Neubie 실증 동일 사건)",
-      "added": "2026-09-02"
-    },
-    "https://techcrunch.com/2026/08/22/two-years-after-launch-walmarts-flipkart-is-closing-in-on-indias-quick-commerce-leaders/": {
-      "reason": "dup of EXCLUDED (사용자 제외 사건(플립카트 미닛츠 확장)의 새 URL 재보도)",
-      "added": "2026-09-02"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#on-sale-filter-includes-coupons-and-promotions": {
-      "reason": "rule-excluded (daily-cap: 파트너 공지)",
-      "added": "2026-09-02"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#replacement-default-shown-before-checkout": {
-      "reason": "rule-excluded (daily-cap: 파트너 공지)",
-      "added": "2026-09-02"
-    },
-    "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#divider-line-element-storefront-pro-5": {
-      "reason": "rule-excluded (daily-cap: 파트너 공지)",
-      "added": "2026-09-02"
-    },
-    "https://institucional.ifood.com.br/releases/ifood-denuncia-keeta-ao-cade-por-praticas-predatorias/": {
-      "reason": "dup of 4f534219 (iFood CADE Keeta 제소 동일 사건, 본문 403)",
-      "added": "2026-09-02"
     },
     "https://view.asiae.co.kr/article/2026090109302891865": {
       "reason": "dup of 146e3e66 (10월 1일 포인트 적립형 배민클럽 신규 상품 출시 동일 발표)",
@@ -1428,6 +1400,42 @@
     "https://www.tradingview.com/news/tradingview:7a22e4c656ef2:0-weekly-recap-uber-secures-87-13-of-delivery-hero-and-sells-14-markets/": {
       "reason": "rule-excluded (Uber-DH SSW 기존 판정 스토리라인)",
       "added": "2026-12-01"
+    },
+    "https://zdnet.co.kr/view/?no=20261201100938": {
+      "reason": "dup of 346131e3 (파트너 공지 우선·기상악화 지역 단위 임시중지)",
+      "added": "2026-12-02"
+    },
+    "https://zdnet.co.kr/view/?no=20261201102012": {
+      "reason": "dup of afc83a2e (파트너 공지 우선·요기패스 Plus)",
+      "added": "2026-12-02"
+    },
+    "https://www.ddaily.co.kr/page/view/2026120108094426433": {
+      "reason": "dup of afc83a2e (파트너 공지 우선·요기패스 Plus)",
+      "added": "2026-12-02"
+    },
+    "https://www.pymnts.com/news/artificial-intelligence/2026/wonders-new-recipe-for-restaurants-starts-with-a-prompt/": {
+      "reason": "dup of 303a5e3f (Wonder Create 재보도)",
+      "added": "2026-12-02"
+    },
+    "https://www.fnnews.com/news/202612011731039622": {
+      "reason": "rule-excluded (로봇배달 대수·반경 확대(메이저 아님))",
+      "added": "2026-12-02"
+    },
+    "https://www.medianama.com/2026/11/223-ondc-model-quick-commerce-firms/": {
+      "reason": "rule-excluded (비식품(전자제품) 하이퍼로컬 시범)",
+      "added": "2026-12-02"
+    },
+    "https://inc42.com/buzz/582947/": {
+      "reason": "rule-excluded (해외 정부·규제 절차(주정부 단속))",
+      "added": "2026-12-02"
+    },
+    "https://gulfnews.com/business/careem-box-goes-global-with-dhl-express-shipping-tie-up-1.500766094": {
+      "reason": "rule-excluded (비식품 소포 배송 제휴)",
+      "added": "2026-12-02"
+    },
+    "https://view.asiae.co.kr/article/2026120109174344160": {
+      "reason": "rule-excluded (dup 요기패스 Plus(파트너 공지 우선))",
+      "added": "2026-12-02"
     }
   },
   "stale_events": [
@@ -1481,5 +1489,10 @@
       "reason": "개별 리테일러·브랜드의 플랫폼 입점 단발 소식 — 전면 제외 대상",
       "added": "2026-08-20"
     }
-  ]
+  ],
+  "partner_state": {
+    "KR-COUPANGEATS": {
+      "max_id": 13404
+    }
+  }
 }
