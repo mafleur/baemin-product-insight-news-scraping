@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "skip_urls": {
     "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#preference-picker": {
       "reason": "dup of 79375bf9 (동일 릴리스 항목 기수집)",
@@ -8,34 +8,6 @@
     "https://docs.instacart.com/storefront/releases/2026_08_0_release_notes#multiple-replacement-options": {
       "reason": "dup of f4e5f913 (동일 릴리스 항목 기수집)",
       "added": "2026-09-07"
-    },
-    "https://view.asiae.co.kr/article/2026090109302891865": {
-      "reason": "dup of 146e3e66 (10월 1일 포인트 적립형 배민클럽 신규 상품 출시 동일 발표)",
-      "added": "2026-09-03"
-    },
-    "https://view.asiae.co.kr/article/2026083108560216989": {
-      "reason": "dup of 1c5381dc (컬리N마트 1년 만에 거래액 10배 성장 동일 보도)",
-      "added": "2026-09-03"
-    },
-    "https://www.watch.impress.co.jp/docs/news/2135036.html": {
-      "reason": "dup of 091cfd1e (데마에칸 사사즈카 자율주행 로봇 배달 실증 동일 건)",
-      "added": "2026-09-03"
-    },
-    "https://finance.biggo.com/news/cb64b4f8-ac7f-4b60-8ea7-04da3659bb28": {
-      "reason": "rule-excluded (daily-check: GLOBAL 단순 손익 보고(Meituan Q2 실적))",
-      "added": "2026-09-03"
-    },
-    "https://techcrunch.com/2026/09/02/delivery-hero-board-backs-ubers-15b-takeover-bid/": {
-      "reason": "rule-excluded (daily-check: Uber-DH 규칙 — 이사회 권고는 결정적 진전 목록 밖)",
-      "added": "2026-09-03"
-    },
-    "https://investors.instacart.com/news-releases/news-release-details/instacart-and-world-market-announce-exclusive-partnership": {
-      "reason": "rule-excluded (daily-check: 개별 업체 입점(화이트리스트 밖))",
-      "added": "2026-09-03"
-    },
-    "https://investors.instacart.com/news-releases/news-release-details/instacart-and-petsense-tractor-supply-launch-exclusive-same-day": {
-      "reason": "rule-excluded (daily-check: 개별 업체 입점(기존 카테고리))",
-      "added": "2026-09-03"
     },
     "https://biz.heraldcorp.com/article/10864239": {
       "reason": "dup of e6afed46 (롯데슈퍼-쿠팡이츠 퀵커머스 제휴 기보도, 점포수·운영시간만 구체화)",
@@ -1436,6 +1408,30 @@
     "https://view.asiae.co.kr/article/2026120109174344160": {
       "reason": "rule-excluded (dup 요기패스 Plus(파트너 공지 우선))",
       "added": "2026-12-02"
+    },
+    "https://www.fnnews.com/news/202611240936116443": {
+      "reason": "dup of 799fc458 (배민애즈 공개 동일 사건)",
+      "added": "2026-12-03"
+    },
+    "https://www.news1.kr/industry/distribution/6371345": {
+      "reason": "dup of afc83a2e (파트너 공지 우선·요기패스 Plus)",
+      "added": "2026-12-03"
+    },
+    "https://www.ddaily.co.kr/page/view/2026120209140964229": {
+      "reason": "rule-excluded (배달앱 MAU 집계 — 사용자 2026-07-09 동일 유형 제외 선례)",
+      "added": "2026-12-03"
+    },
+    "https://www.ddaily.co.kr/page/view/2026120111553975722": {
+      "reason": "rule-excluded (배민 딜리 운영 확대 — 로봇 메이저 건 아님)",
+      "added": "2026-12-03"
+    },
+    "https://www.hankyung.com/article/2026120255041": {
+      "reason": "rule-excluded (배민 딜리 운영 확대 — 로봇 메이저 건 아님)",
+      "added": "2026-12-03"
+    },
+    "https://www.marketscreener.com/news/doordash-inc-signs-usd-131-5-million-settlement-with-new-york-city-department-of-consumer-and-worker-ce7851dcd88cf526": {
+      "reason": "rule-excluded (라이더 임금 체불 합의 — 노동 이슈)",
+      "added": "2026-12-03"
     }
   },
   "stale_events": [
@@ -1492,7 +1488,7 @@
   ],
   "partner_state": {
     "KR-COUPANGEATS": {
-      "max_id": 13404
+      "max_id": 13480
     }
   }
 }
