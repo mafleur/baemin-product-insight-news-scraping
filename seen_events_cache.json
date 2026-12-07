@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "skip_urls": {
     "https://merchants.ubereats.com/us/en/resources/articles/product-highlights/sept-2026-ads-offers-updates/": {
       "reason": "dup of e1519c8c (Uber Eats 광고툴 개편 공지 기수집)",
@@ -1432,6 +1432,38 @@
     "https://www.restaurantdive.com/news/grubhub-chicago-17-million-dollar-settlement/876218/": {
       "reason": "rule-excluded (해외 규제 절차·비타겟)",
       "added": "2026-12-07"
+    },
+    "https://www.techm.kr/news/articleView.html?idxno=158111": {
+      "reason": "dup of 5975b638 (쿠팡이츠 도착보장 전국 확대 동일 사건)",
+      "added": "2026-12-08"
+    },
+    "https://www.pymnts.com/commerce/ecommerce/2026/gopuff-integrates-with-metas-muse-and-adds-warehouse/": {
+      "reason": "dup of 38505061 (고퍼프 메타 Muse 연동 동일 사건)",
+      "added": "2026-12-08"
+    },
+    "https://www.digitalcommerce360.com/2026/12/03/instacart-extracart-multi-store-ordering/amp/": {
+      "reason": "dup of 8f1957fa (인스타카트 ExtraCart 동일 사건)",
+      "added": "2026-12-08"
+    },
+    "https://inc42.com/buzz/swiggy-instamart-faces-regulatory-heat-over-stock-violations-in-vizag-report/": {
+      "reason": "rule-excluded (해외 규제 절차)",
+      "added": "2026-12-08"
+    },
+    "https://www.fnnews.com/news/202611250915365035": {
+      "reason": "rule-excluded (할인 제휴)",
+      "added": "2026-12-08"
+    },
+    "https://www.nrn.com/restaurant-technology/doordash-and-wing-to-expand-drone-delivery-to-7-more-cities": {
+      "reason": "rule-excluded (드론 지역 확대)",
+      "added": "2026-12-08"
+    },
+    "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/": {
+      "reason": "rule-excluded (드론 지역 확대)",
+      "added": "2026-12-08"
+    },
+    "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": {
+      "reason": "rule-excluded (daily-check: 개별 업체 연동)",
+      "added": "2026-12-08"
     }
   },
   "stale_events": [
