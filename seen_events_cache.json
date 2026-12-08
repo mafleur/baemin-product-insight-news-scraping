@@ -1,37 +1,9 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "skip_urls": {
     "https://merchants.ubereats.com/us/en/resources/articles/product-highlights/sept-2026-ads-offers-updates/": {
       "reason": "dup of e1519c8c (Uber Eats 광고툴 개편 공지 기수집)",
       "added": "2026-09-16"
-    },
-    "https://www.youthdaily.co.kr/news/article.html?no=225656": {
-      "reason": "dup of 59a8025f (민트스타 전국 4000곳 확대와 동일 사건)",
-      "added": "2026-09-08"
-    },
-    "https://www.etoday.co.kr/news/view/2622310": {
-      "reason": "dup of e6afed46 (롯데슈퍼-쿠팡이츠 퀵커머스 재진입 8/30 기사에 이미 포함)",
-      "added": "2026-09-08"
-    },
-    "https://www.fnnews.com/news/202609071814265388": {
-      "reason": "dup of b181f015 (동일 매체·동일일자 같은 기사 재게재)",
-      "added": "2026-09-08"
-    },
-    "https://www.bloomberg.com/news/articles/2026-09-02/meituan-s-500-estimate-surge-may-revive-china-delivery-stocks": {
-      "reason": "rule-excluded (해외 단순 손익·주가 뉴스 + Bloomberg 페이월)",
-      "added": "2026-09-08"
-    },
-    "https://www.bloomberg.com/news/articles/2026-09-02/delivery-hero-board-recommends-holders-accept-uber-takeover-bid-mtkbg82t": {
-      "reason": "rule-excluded (Uber-DH 규칙: 이사회 권고는 결정적 진전(딜 종결·경쟁당국 최종결정) 아님)",
-      "added": "2026-09-08"
-    },
-    "https://www.venturesquare.net/1109647": {
-      "reason": "dup of 1c5381dc (컬리N마트 1년 거래액 10배 동일 발표(매체만 다름))",
-      "added": "2026-09-09"
-    },
-    "https://www.kpinews.kr/newsView/1065575407170545": {
-      "reason": "dup of 0d92055a (땡배달비 인상·당일 철회 동일 사건)",
-      "added": "2026-09-09"
     },
     "https://www.ajunews.com/view/20260831084341712": {
       "reason": "dup of 1c5381dc (컬리N마트 1년 거래액 10배 동일 발표)",
@@ -1464,6 +1436,42 @@
     "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/": {
       "reason": "rule-excluded (daily-check: 개별 업체 연동)",
       "added": "2026-12-08"
+    },
+    "https://www.ddaily.co.kr/page/view/2026120419572799034": {
+      "reason": "dup of 593a553a (쿠팡이츠 한집배달 요금 개편 동일 사건)",
+      "added": "2026-12-09"
+    },
+    "https://view.asiae.co.kr/article/2026120708323708249": {
+      "reason": "dup of 5975b638 (쿠팡이츠 도착보장 전국 확대 동일 사건)",
+      "added": "2026-12-09"
+    },
+    "https://www.ddaily.co.kr/page/view/2026120409531918854": {
+      "reason": "dup of 12a198d0 (쿠팡이츠 옆동네맛집 확대 동일 스토리라인)",
+      "added": "2026-12-09"
+    },
+    "https://partners.coupangeats.com/news/policies/13583/": {
+      "reason": "dup of 373f6003 (쿠팡이츠 AI 악성 리뷰 차단 동일 사건)",
+      "added": "2026-12-09"
+    },
+    "https://www.ddaily.co.kr/page/view/2026120421153965472": {
+      "reason": "rule-excluded (쿠팡이츠 배달비 개편 해설·동일 사건 DB 존재)",
+      "added": "2026-12-09"
+    },
+    "https://finance.yahoo.com/technology/ai/articles/wing-doordash-ramp-drone-delivery-183909400.html": {
+      "reason": "rule-excluded (드론 지역 확대)",
+      "added": "2026-12-09"
+    },
+    "https://www.newspim.com/news/view/20261207001029": {
+      "reason": "rule-excluded (daily-check: 개별 업체 연동(비화이트리스트))",
+      "added": "2026-12-09"
+    },
+    "https://inc42.com/buzz/swiggy-instamart-plans-to-exit-10-cities-amid-business-restructuring/": {
+      "reason": "rule-excluded (지역 단위 구조조정(도시 철수 계획))",
+      "added": "2026-12-09"
+    },
+    "https://startups.com.br/negocios/ifood-bate-1m-de-pedidos-com-o-envios-e-mira-10m-por-mes-com-frota-ociosa/": {
+      "reason": "rule-excluded (단계적 확대·마일스톤 후속(Envios 출시 기수집))",
+      "added": "2026-12-09"
     }
   },
   "stale_events": [
@@ -1520,7 +1528,7 @@
   ],
   "partner_state": {
     "KR-COUPANGEATS": {
-      "max_id": 13480
+      "max_id": 13901
     }
   }
 }
