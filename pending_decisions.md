@@ -135,6 +135,3 @@
 
 ## 2026-11-26
 - [ ] 🆕 신규 업체: 래티브 (배달 데이터 분석 플랫폼 '래티브온' 출시) — 타겟 추가하려면 `ADD` 표시
-
-## 2026-12-08
-- [ ] 🆕 신규 업체: BigBasket (BigBasket To Shut bbDaily In 18 Cities Amid Quick Commerce Push) — 타겟 추가하려면 `ADD` 표시
