@@ -1,29 +1,9 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "skip_urls": {
     "https://merchants.ubereats.com/us/en/resources/articles/product-highlights/sept-2026-ads-offers-updates/": {
       "reason": "dup of e1519c8c (Uber Eats 광고툴 개편 공지 기수집)",
       "added": "2026-09-16"
-    },
-    "https://www.ajunews.com/view/20260831084341712": {
-      "reason": "dup of 1c5381dc (컬리N마트 1년 거래액 10배 동일 발표)",
-      "added": "2026-09-10"
-    },
-    "https://www.grocerydive.com/news/instacart-shipt-launch-ai-powered-shopping-assistants/829859/": {
-      "reason": "dup of b5b86785 (동일 클레멘타인 출시, 우선순위 낮은 매체)",
-      "added": "2026-09-10"
-    },
-    "https://www.modernretail.co/technology/instacart-launches-custom-ai-assistants-for-retailers-and-its-own/": {
-      "reason": "dup of b5b86785 (클레멘타인·카트어시스턴트 동일 패키지 발표)",
-      "added": "2026-09-10"
-    },
-    "https://finance.yahoo.com/markets/stocks/articles/meituan-mpngf-q2-2026-earnings-190123345.html": {
-      "reason": "dup of bd32b2a3 (메이투안 2분기 흑자전환 동일 사건)",
-      "added": "2026-09-10"
-    },
-    "https://www.kpinews.kr/newsView/1065592954430235": {
-      "reason": "rule-excluded (early-dedup 0.67: 땡배달비 인상 철회 = 기존 0d6ce25d)",
-      "added": "2026-09-10"
     },
     "https://company.instacart.com/pressreleases/meet-clementine-instacart-s-ai-shopping-assistant-that-takes-what-s-for-dinner-off-your-plate": {
       "reason": "dup of b5b86785 (동일 사건(인스타카트 클레멘타인 출시) 기수집)",
@@ -1472,6 +1452,26 @@
     "https://startups.com.br/negocios/ifood-bate-1m-de-pedidos-com-o-envios-e-mira-10m-por-mes-com-frota-ociosa/": {
       "reason": "rule-excluded (단계적 확대·마일스톤 후속(Envios 출시 기수집))",
       "added": "2026-12-09"
+    },
+    "https://www.pymnts.com/news/retail/2026/instacart-and-kroger-chase-the-second-grocery-order/": {
+      "reason": "dup of 8f1957fa (Instacart ExtraCart 재보도)",
+      "added": "2026-12-10"
+    },
+    "https://www.businesstoday.in/latest/corporate/story/swiggy-instamart-plans-to-exit-tier-2-tier-3-cities-reassessing-expansion-strategy-report-572047-2026-12-09": {
+      "reason": "rule-excluded (지역 단위 구조조정·Instamart 도시 철수 후속)",
+      "added": "2026-12-10"
+    },
+    "https://www.pymnts.com/news/delivery/2026/doordash-expands-drone-delivery-partnership-with-wing/": {
+      "reason": "rule-excluded (드론 지역 확대·기존 수집 사건)",
+      "added": "2026-12-10"
+    },
+    "https://www.businesstoday.in/india/story/18-5-lakh-kirana-shops-at-risk-of-closure-by-2031-warns-retailers-body-572242-2026-12-09": {
+      "reason": "rule-excluded (업계 단체 경고·정책 변경 없음)",
+      "added": "2026-12-10"
+    },
+    "https://www.infomoney.com.br/business/fralda-figurinha-e-hamburguer-veja-os-produtos-mais-pedidos-no-ifood-em-2026/": {
+      "reason": "rule-excluded (연말 주문 결산·수치 집계성)",
+      "added": "2026-12-10"
     }
   },
   "stale_events": [
@@ -1528,7 +1528,7 @@
   ],
   "partner_state": {
     "KR-COUPANGEATS": {
-      "max_id": 13901
+      "max_id": 14032
     }
   }
 }
