@@ -1,17 +1,9 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "skip_urls": {
     "https://merchants.ubereats.com/us/en/resources/articles/product-highlights/sept-2026-ads-offers-updates/": {
       "reason": "dup of e1519c8c (Uber Eats 광고툴 개편 공지 기수집)",
       "added": "2026-09-16"
-    },
-    "https://www.edaily.co.kr/News/Read?newsId=03129126645580120": {
-      "reason": "dup of e6afed46 (롯데슈퍼-쿠팡이츠 입점 건의 후속 보도)",
-      "added": "2026-09-15"
-    },
-    "https://view.asiae.co.kr/article/2026090308260252511": {
-      "reason": "dup of 0576793e (부릉 AI 자동조정 요금제 도입 동일 발표)",
-      "added": "2026-09-15"
     },
     "https://developer.ifood.com.br/pt-BR/docs/changelog.md#2026-09-25": {
       "reason": "rule-excluded (개별 API 단위 변경 — 2026-09-16 규칙 강화)",
@@ -1496,6 +1488,70 @@
     "https://partner.yogiyo.co.kr/content/view/매출에누리": {
       "reason": "rule-excluded (약관·세무 처리 변경, 정산 변동 없음)",
       "added": "2026-12-14"
+    },
+    "https://m.ddaily.co.kr/page/view/2026120909411744052": {
+      "reason": "dup of fc696354 (쿠팡 공급계약 개편 동일 건)",
+      "added": "2026-12-15"
+    },
+    "https://www.ajunews.com/view/20261210092833962": {
+      "reason": "dup of a406f8f8 (땡겨요·대구시 협약 동일 건)",
+      "added": "2026-12-15"
+    },
+    "https://developer.ifood.com.br/pt-BR/docs/changelog.md#2027-01-01": {
+      "reason": "rule-excluded (partner: 세무 해석 변경(정산 불변)·이전 실행 일관 제외)",
+      "added": "2026-12-15"
+    },
+    "https://www.fnnews.com/news/202612111006110466": {
+      "reason": "rule-excluded (제휴카드 전면 제외)",
+      "added": "2026-12-15"
+    },
+    "https://www.news1.kr/industry/sb-founded/6381498": {
+      "reason": "rule-excluded (상생·동반성장)",
+      "added": "2026-12-15"
+    },
+    "https://view.asiae.co.kr/article/2026120916431409788": {
+      "reason": "rule-excluded (상생협약)",
+      "added": "2026-12-15"
+    },
+    "https://view.asiae.co.kr/article/2026120917102187033": {
+      "reason": "rule-excluded (프로모션 경쟁 해설)",
+      "added": "2026-12-15"
+    },
+    "https://www.fnnews.com/news/202612021416413654": {
+      "reason": "rule-excluded (수수료 동결 연장(변경 없음)·상생)",
+      "added": "2026-12-15"
+    },
+    "https://www.deccanchronicle.com/amp/business/market/swiggy-scales-back-instamart-in-smaller-cities-says-financial-impact-is-minimal-2012300": {
+      "reason": "rule-excluded (지역 단위 축소)",
+      "added": "2026-12-15"
+    },
+    "https://inc42.com/buzz/eternal-cfo-calls-food-delivery-growth-a-subsidy-fuelled-sugar-rush/": {
+      "reason": "rule-excluded (경영진 발언·매장수 집계)",
+      "added": "2026-12-15"
+    },
+    "https://neofeed.com.br/negocios/o-bastidor-de-como-ifood-e-empresas-de-delivery-chegaram-ao-cenario-menos-pior-da-cide-digital/": {
+      "reason": "rule-excluded (해외 입법 해설(미확정))",
+      "added": "2026-12-15"
+    },
+    "https://www.ddaily.co.kr/page/view/2026120911220333539": {
+      "reason": "rule-excluded (pre-dup c4d2b8f0)",
+      "added": "2026-12-15"
+    },
+    "https://www.etnews.com/20261210000277": {
+      "reason": "rule-excluded (pre-dup caebc13c)",
+      "added": "2026-12-15"
+    },
+    "https://ceoscoredaily.com/page/view/2026120116523625694": {
+      "reason": "rule-excluded (pre-dup afc83a2e)",
+      "added": "2026-12-15"
+    },
+    "https://www.ajunews.com/view/20261211140042851": {
+      "reason": "rule-excluded (pre-dup 2f4bdcc5)",
+      "added": "2026-12-15"
+    },
+    "https://mena.entrepreneur.com/business-news/careem-launches-askcareem-in-dubai-and-amman": {
+      "reason": "rule-excluded (pre-dup a37a07d3)",
+      "added": "2026-12-15"
     }
   },
   "stale_events": [
