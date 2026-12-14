@@ -1,29 +1,9 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-14",
   "skip_urls": {
     "https://merchants.ubereats.com/us/en/resources/articles/product-highlights/sept-2026-ads-offers-updates/": {
       "reason": "dup of e1519c8c (Uber Eats 광고툴 개편 공지 기수집)",
       "added": "2026-09-16"
-    },
-    "https://company.instacart.com/pressreleases/meet-clementine-instacart-s-ai-shopping-assistant-that-takes-what-s-for-dinner-off-your-plate": {
-      "reason": "dup of b5b86785 (동일 사건(인스타카트 클레멘타인 출시) 기수집)",
-      "added": "2026-09-14"
-    },
-    "https://marketech-apac.com/foodpanda-brings-food-delivery-to-chatgpt-and-claude-with-new-ai-plug-in/": {
-      "reason": "dup of EXCLUDED (DH 그룹 Glovo 동일 기능 순차 발표(사용자 제외 사건))",
-      "added": "2026-09-14"
-    },
-    "https://www.etnews.com/20260909000226": {
-      "reason": "rule-excluded (daily-check: 음식배달·퀵커머스 범위 밖(리테일 가구 설치 물류))",
-      "added": "2026-09-14"
-    },
-    "https://www.g-enews.com/article/Distribution/2026/09/202609111434128152740eacf404_1": {
-      "reason": "rule-excluded (rule-excluded: 해설·분석성 + 개인정보 유출 여파(배민 건만 수집))",
-      "added": "2026-09-14"
-    },
-    "https://about.doordash.com/en-us/news/doordash-and-locally-partner": {
-      "reason": "rule-excluded (daily-check: 개별 업체 입점·연동(Locally 화이트리스트 미해당))",
-      "added": "2026-09-14"
     },
     "https://www.edaily.co.kr/News/Read?newsId=03129126645580120": {
       "reason": "dup of e6afed46 (롯데슈퍼-쿠팡이츠 입점 건의 후속 보도)",
@@ -1472,6 +1452,50 @@
     "https://www.infomoney.com.br/business/fralda-figurinha-e-hamburguer-veja-os-produtos-mais-pedidos-no-ifood-em-2026/": {
       "reason": "rule-excluded (연말 주문 결산·수치 집계성)",
       "added": "2026-12-10"
+    },
+    "https://partner.yogiyo.co.kr/content/view/통합결제_서비스_오픈_261209": {
+      "reason": "dup of c4d2b8f0 (요기요 5개 가게 통합결제=통합 장바구니 개편)",
+      "added": "2026-12-14"
+    },
+    "https://www.ddaily.co.kr/page/view/2026121009081950707": {
+      "reason": "dup of 2f4bdcc5 (롯데슈퍼 배민 장보기 입점 동일 사건)",
+      "added": "2026-12-14"
+    },
+    "https://www.news1.kr/local/daegu-gyeongbuk/6382470": {
+      "reason": "dup of 64de7d9e (대구 공공배달앱 땡겨요 전환 동일 스토리라인)",
+      "added": "2026-12-14"
+    },
+    "https://view.asiae.co.kr/article/2026120917521594089": {
+      "reason": "rule-excluded (same-story: mt 8161d34d 채택)",
+      "added": "2026-12-14"
+    },
+    "https://www.ddaily.co.kr/page/view/2026120916494972440": {
+      "reason": "rule-excluded (상생협약)",
+      "added": "2026-12-14"
+    },
+    "https://www.businesstoday.in/latest/trends/photo/blinkit-vs-zepto-vs-instamart-who-gets-the-most-orders-from-each-dark-store-572688-2026-12-12": {
+      "reason": "rule-excluded (다크스토어 수치 집계성)",
+      "added": "2026-12-14"
+    },
+    "https://techstory.in/swiggys-instamart-to-shut-operations-in-10-cities-amid-cost-cutting-push-days-after-340-layoffs/": {
+      "reason": "rule-excluded (지역 구조조정)",
+      "added": "2026-12-14"
+    },
+    "https://finance.yahoo.com/technology/articles/doordash-expands-futuristic-delivery-millions-173300710.html": {
+      "reason": "rule-excluded (드론 시범 확대)",
+      "added": "2026-12-14"
+    },
+    "https://www.pymnts.com/cpi-posts/uber-eats-japan-faces-antitrust-scrutiny-over-exclusive-restaurant-deals/": {
+      "reason": "rule-excluded (해외 규제 절차(조사 단계))",
+      "added": "2026-12-14"
+    },
+    "https://www.pymnts.com/startups/2026/grubhub-and-instacart-vets-launch-food-delivery-firm-bites/": {
+      "reason": "rule-excluded (단순 투자유치)",
+      "added": "2026-12-14"
+    },
+    "https://partner.yogiyo.co.kr/content/view/매출에누리": {
+      "reason": "rule-excluded (약관·세무 처리 변경, 정산 변동 없음)",
+      "added": "2026-12-14"
     }
   },
   "stale_events": [
