@@ -1,58 +1,6 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "skip_urls": {
-    "https://merchants.ubereats.com/us/en/resources/articles/product-highlights/sept-2026-ads-offers-updates/": {
-      "reason": "dup of e1519c8c (Uber Eats 광고툴 개편 공지 기수집)",
-      "added": "2026-09-16"
-    },
-    "https://developer.ifood.com.br/pt-BR/docs/changelog.md#2026-09-25": {
-      "reason": "rule-excluded (개별 API 단위 변경 — 2026-09-16 규칙 강화)",
-      "added": "2026-09-16"
-    },
-    "https://www.newspim.com/news/view/20260907000027": {
-      "reason": "dup of e6afed46 (롯데슈퍼-쿠팡이츠 퀵커머스 재보도)",
-      "added": "2026-09-16"
-    },
-    "https://www.fntimes.com/html/view.php?ud=202609031454092474b5b890e35c_18": {
-      "reason": "dup of 3f919b2b (컬리 실적·컬리N마트 종합 재보도)",
-      "added": "2026-09-16"
-    },
-    "https://www.betanews.net/article/view/beta202609140031": {
-      "reason": "dup of 318a0d85 (땡겨요 회원 1000만명 동일 사건)",
-      "added": "2026-09-16"
-    },
-    "https://www.newspim.com/news/view/20260907000374": {
-      "reason": "dup of 85b69293 (배달앱 단골관리 기능 트렌드 재보도)",
-      "added": "2026-09-16"
-    },
-    "https://www.seoul.co.kr/news/economy/distribution/2026/09/08/20260908032006": {
-      "reason": "dup of 59852170 (편의점 퀵커머스 매출 급증 재보도)",
-      "added": "2026-09-16"
-    },
-    "https://news.sbs.co.kr/english/article.do?news_id=N1008754063": {
-      "reason": "dup of 2f8741e6 (후보간 교차중복 — 중기중앙회 조사 영문판)",
-      "added": "2026-09-16"
-    },
-    "https://www.pymnts.com/news/artificial-intelligence/2026/instacarts-clementine-ai-turns-one-message-into-a-grocery-cart/": {
-      "reason": "dup of b5b86785 (Clementine AI 출시 동일 사건)",
-      "added": "2026-09-16"
-    },
-    "https://developer.ifood.com.br/pt-BR/docs/changelog.md#2026-09-08": {
-      "reason": "dup of EXCLUDED (사용자 제외 사건 재수집)",
-      "added": "2026-09-16"
-    },
-    "https://www.rocketnow.co.jp/pr/19540/": {
-      "reason": "dup of 7408952e (로켓나우 DL 마일스톤 단계적 확대)",
-      "added": "2026-09-16"
-    },
-    "https://pulse2.com/grab-to-acquire-60-of-atome-financial-for-1-49-billion-and-plans-to-buy-remaining-40": {
-      "reason": "rule-excluded (TLDR: SEA 권역 로컬 + 비배달 핀테크 M&A)",
-      "added": "2026-09-16"
-    },
-    "https://developer.ifood.com.br/pt-BR/docs/changelog.md#2026-09-14": {
-      "reason": "rule-excluded (개별 API 단위 변경 — 2026-09-16 규칙 강화)",
-      "added": "2026-09-16"
-    },
     "https://www.g-enews.com/article/Distribution/2026/09/202609161542521207740eacf404_1": {
       "reason": "dup of fbb4d2d3 (배민B마트 vs 쿠팡나우 퀵커머스 경쟁 동일 사건)",
       "added": "2026-09-17"
@@ -1552,6 +1500,62 @@
     "https://mena.entrepreneur.com/business-news/careem-launches-askcareem-in-dubai-and-amman": {
       "reason": "rule-excluded (pre-dup a37a07d3)",
       "added": "2026-12-15"
+    },
+    "https://www.newspim.com/news/view/20261211000450": {
+      "reason": "dup of 2f4bdcc5 (롯데슈퍼 배민 입점·SSM 4사 재보도)",
+      "added": "2026-12-16"
+    },
+    "https://www.pymnts.com/news/merchant-innovation/2026/adyen-klarna-and-instacart-move-into-the-marketing-department/": {
+      "reason": "dup of 47a35310 (클레멘타인 스폰서 광고 테스트 동일 건)",
+      "added": "2026-12-16"
+    },
+    "https://view.asiae.co.kr/article/2026120617362632705": {
+      "reason": "rule-excluded (pre-dup 5975b638)",
+      "added": "2026-12-16"
+    },
+    "https://view.asiae.co.kr/article/2026120409592637290": {
+      "reason": "rule-excluded (pre-dup 12a198d0)",
+      "added": "2026-12-16"
+    },
+    "https://byline.network/2026/12/04_29182773-3/": {
+      "reason": "rule-excluded (pre-dup 593a553a)",
+      "added": "2026-12-16"
+    },
+    "https://www.fnnews.com/news/202612100933226205": {
+      "reason": "rule-excluded (pre-dup a406f8f8)",
+      "added": "2026-12-16"
+    },
+    "https://view.asiae.co.kr/article/2026120908221462930": {
+      "reason": "rule-excluded (pre-dup c4d2b8f0)",
+      "added": "2026-12-16"
+    },
+    "https://www.etoday.co.kr/news/view/2660087": {
+      "reason": "rule-excluded (pre-dup f756286d)",
+      "added": "2026-12-16"
+    },
+    "https://tradearabia.com/News/491162/Careem-launches-AskCareem-the-%E2%80%98Everything-Agent%E2%80%99": {
+      "reason": "rule-excluded (pre-dup a37a07d3)",
+      "added": "2026-12-16"
+    },
+    "https://www.restaurantbusinessonline.com/technology/feds-eye-black-box-third-party-delivery-pricing": {
+      "reason": "rule-excluded (해외 규제 절차·조사 단계)",
+      "added": "2026-12-16"
+    },
+    "https://m.sedaily.com/article/20124853": {
+      "reason": "rule-excluded (연말 프로모션 종합·기존 기능 재소개)",
+      "added": "2026-12-16"
+    },
+    "https://inc42.com/features/quick-commerce-in-2026-a-tale-of-two-balance-sheets/": {
+      "reason": "rule-excluded (해외 단순 손익)",
+      "added": "2026-12-16"
+    },
+    "https://finance.yahoo.com/media-advertising/articles/turn-next-delivery-next-getaway-140000106.html": {
+      "reason": "rule-excluded (제휴 적립 혜택(프로모션성))",
+      "added": "2026-12-16"
+    },
+    "https://startups.com.br/negocios/inovacao-aberta/ifood-muda-estrategia-de-inovacao-aberta-para-aproximar-startups-do-negocio/": {
+      "reason": "rule-excluded (제품·사업구조 변화 없음(오픈이노베이션 프로그램))",
+      "added": "2026-12-16"
     }
   },
   "stale_events": [
