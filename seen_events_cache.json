@@ -1,26 +1,6 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "skip_urls": {
-    "https://www.g-enews.com/article/Distribution/2026/09/202609161542521207740eacf404_1": {
-      "reason": "dup of fbb4d2d3 (배민B마트 vs 쿠팡나우 퀵커머스 경쟁 동일 사건)",
-      "added": "2026-09-17"
-    },
-    "https://rojotoshosai.jp/rocket-now-8-million-downloads-food-delivery-2026/": {
-      "reason": "dup of 7408952e (로켓나우 800만 DL 동일 발표)",
-      "added": "2026-09-17"
-    },
-    "https://view.asiae.co.kr/article/2026091515244632297": {
-      "reason": "dup of 2f8741e6 (중기중앙회 거래비용 26.2% 동일 조사)",
-      "added": "2026-09-17"
-    },
-    "https://www.cnbc.com/2026/09/16/grab-financial-services-atome-purchase-.html": {
-      "reason": "dup of pulse2 기수집 (Grab-Atome 60% 인수 동일 사건)",
-      "added": "2026-09-17"
-    },
-    "https://inc42.com/buzz/govt-tightens-ecommerce-rules-ahead-of-the-festive-season/": {
-      "reason": "user-excluded (2026-09-17)",
-      "added": "2026-09-17"
-    },
     "https://www.sedaily.com/article/20093130": {
       "reason": "dup of 5db455f0 (배민 AI 배달시간 예측 = 준비시간 입력 개선 공지와 동일 사건)",
       "added": "2026-09-22"
@@ -1556,6 +1536,26 @@
     "https://startups.com.br/negocios/inovacao-aberta/ifood-muda-estrategia-de-inovacao-aberta-para-aproximar-startups-do-negocio/": {
       "reason": "rule-excluded (제품·사업구조 변화 없음(오픈이노베이션 프로그램))",
       "added": "2026-12-16"
+    },
+    "https://consumidormoderno.com.br/ifood-entregas-rapidas-logistica-reversa/": {
+      "reason": "dup of 6345db1f (Envios iFood 같은 스토리라인, 역물류는 계획 단계)",
+      "added": "2026-12-17"
+    },
+    "https://technode.global/2026/12/15/delivery-heros-foodpanda-adds-agoda-travel-perks-to-pandapro-subscription-in-8-asian-markets/": {
+      "reason": "rule-excluded (§4-27 동남아 로컬·구독 혜택 제휴)",
+      "added": "2026-12-17"
+    },
+    "https://finance.yahoo.com/technology/articles/uber-illumia-partner-advance-innovation-190000344.html": {
+      "reason": "rule-excluded (§4-21 비화이트리스트 개별 제휴(캠퍼스 급식))",
+      "added": "2026-12-17"
+    },
+    "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-american-airlines-stock-100734605.html": {
+      "reason": "rule-excluded (§4-21 비화이트리스트 제휴·§4-2 주가 반응형)",
+      "added": "2026-12-17"
+    },
+    "https://zdnet.co.kr/view/?no=20261216160926": {
+      "reason": "rule-excluded (아파트 배달 오토바이 출입 갈등, 지역·라이더 이슈로 확정 정책 변화 없음)",
+      "added": "2026-12-17"
     }
   },
   "stale_events": [
@@ -1612,7 +1612,7 @@
   ],
   "partner_state": {
     "KR-COUPANGEATS": {
-      "max_id": 14032
+      "max_id": 14649
     }
   }
 }
