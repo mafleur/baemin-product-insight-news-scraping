@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-21",
   "skip_urls": {
     "https://www.sedaily.com/article/20093130": {
       "reason": "dup of 5db455f0 (배민 AI 배달시간 예측 = 준비시간 입력 개선 공지와 동일 사건)",
@@ -1556,6 +1556,30 @@
     "https://zdnet.co.kr/view/?no=20261216160926": {
       "reason": "rule-excluded (아파트 배달 오토바이 출입 갈등, 지역·라이더 이슈로 확정 정책 변화 없음)",
       "added": "2026-12-17"
+    },
+    "https://zdnet.co.kr/view/?no=20261217100223": {
+      "reason": "dup of eb818432 (pre-dup 요기요 카카오 카나나 연동 동일 사건)",
+      "added": "2026-12-21"
+    },
+    "https://gironews.com/varejo-digital/ifood-projeta-10-milhoes-de-entregas-mensais-no-envios-em-2027/": {
+      "reason": "dup of 6345db1f (pre-dup iFood Envios 목표 동일 사안)",
+      "added": "2026-12-21"
+    },
+    "https://www.techm.kr/news/articleView.html?idxno=158448": {
+      "reason": "rule-excluded (후보 간 중복(etnews 노브랜드 채택))",
+      "added": "2026-12-21"
+    },
+    "https://newsway.co.kr/news/view?ud=2026121812144843345": {
+      "reason": "rule-excluded (§3 미해당: 회원·MAU 수치와 마케팅 방향 기사, 제품·정책 변경 없음)",
+      "added": "2026-12-21"
+    },
+    "https://www.restaurantdive.com/news/olive-garden-darden-exclusivity-agreement-uber-price-transparency/886308/": {
+      "reason": "rule-excluded (§4-21 입점·연동 단발(Darden 화이트리스트 밖, b·c 해당 없음))",
+      "added": "2026-12-21"
+    },
+    "https://www.nrn.com/restaurant-technology/the-10-biggest-restaurant-delivery-stories-of-2026": {
+      "reason": "rule-excluded (연말 결산 재정리 기사, 새 사건 없음)",
+      "added": "2026-12-21"
     }
   },
   "stale_events": [
@@ -1612,7 +1636,7 @@
   ],
   "partner_state": {
     "KR-COUPANGEATS": {
-      "max_id": 14649
+      "max_id": 14838
     }
   }
 }

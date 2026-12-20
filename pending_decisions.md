@@ -138,3 +138,6 @@
 
 ## 2026-12-15
 - [ ] 🆕 신규 업체: Hyprlabs (죽스 공동창업자의 새 프로젝트, 변신형 배달 로봇 공개) — 타겟 추가하려면 `ADD` 표시
+
+## 2026-12-21
+- [ ] 📝 화이트리스트 후보: Darden(Olive Garden) — Uber Eats 독점 배달 계약·이중 가격 표시(2026-12-18) → https://www.restaurantdive.com/news/olive-garden-darden-exclusivity-agreement-uber-price-transparency/886308/ — §4-21 화이트리스트에 넣으려면 `ADD` 표시
