@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "skip_urls": {
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=88790": {
       "reason": "dup of 6cdbbaad (우아한테크콘퍼런스 2026 개최 동일 사건(이투데이 기수집))",
@@ -1548,6 +1548,26 @@
     "https://inc42.com/features/inside-swiggys-year-of-fighting-on-two-fronts/": {
       "reason": "rule-excluded (연간 회고 기획, 손익·인사·감원 재정리 §4-5·7·26)",
       "added": "2026-12-22"
+    },
+    "https://m.sedaily.com/article/20128938": {
+      "reason": "rule-excluded (pre-dup 63e8e2dd (외국인 배달 주문 급증, 같은 사건))",
+      "added": "2026-12-23"
+    },
+    "https://www.news1.kr/industry/sb-founded/6395428": {
+      "reason": "rule-excluded (pre-dup ef9201e7 (상생배달앱 사업, 사업자 선정 지연 = 진행 단계))",
+      "added": "2026-12-23"
+    },
+    "https://www.hankyung.com/article/202612213624i": {
+      "reason": "rule-excluded (§4-14 해설 (끼워팔기 재심사 진행 중, 확정 조치 없음))",
+      "added": "2026-12-23"
+    },
+    "https://www.ddaily.co.kr/page/view/2026122109302802176": {
+      "reason": "rule-excluded (§4-14 통계 인용 (소비자 설문))",
+      "added": "2026-12-23"
+    },
+    "https://www.etnews.com/20261217000265": {
+      "reason": "rule-excluded (§4-8 행사 홍보 기사 (푸드페스타·포장재 리뉴얼, 저신호))",
+      "added": "2026-12-23"
     }
   },
   "stale_events": [
@@ -1604,7 +1624,7 @@
   ],
   "partner_state": {
     "KR-COUPANGEATS": {
-      "max_id": 14838
+      "max_id": 15054
     }
   }
 }
