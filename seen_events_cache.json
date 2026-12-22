@@ -1,50 +1,6 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "skip_urls": {
-    "https://www.sedaily.com/article/20093130": {
-      "reason": "dup of 5db455f0 (배민 AI 배달시간 예측 = 준비시간 입력 개선 공지와 동일 사건)",
-      "added": "2026-09-22"
-    },
-    "https://www.dailian.co.kr/news/view/1690260/%EC%8B%A0%ED%95%9C%EC%9D%80%ED%96%89-%EB%95%A1%EA%B2%A8%EC%9A%94-%ED%9A%8C%EC%9B%90-1000%EB%A7%8C%EB%AA%85-%EB%8B%AC-2026": {
-      "reason": "dup of 318a0d85 (땡겨요 회원 1000만 돌파 동일 사건)",
-      "added": "2026-09-22"
-    },
-    "https://www.hankyung.com/article/2026091073521": {
-      "reason": "dup of 318a0d85 (1000만 회원 임박 — 동일 마일스톤 선행 단계)",
-      "added": "2026-09-22"
-    },
-    "https://wproo.com/2026/09/17/nova-inteligencia-artificial-do-ifood-auxilia-restaurantes-a-impulsionar-vendas-via-whatsapp/": {
-      "reason": "dup of e053aae9 (iFood 식당용 AI 출시의 왓츠앱 앵글)",
-      "added": "2026-09-22"
-    },
-    "https://antihype.com.br/c/negocios/ifood-investimento-24-bilhoes-envios-lojas/": {
-      "reason": "dup of a947fb5e (iFood 240억 헤알 투자 발표 동일 사건)",
-      "added": "2026-09-22"
-    },
-    "https://agenciagbc.com/2026/09/18/ifood-prepara-mudanca-que-pode-transformar-as-compras-de-supermercado-no-brasil/": {
-      "reason": "dup of a947fb5e (iFood 240억 헤알 투자의 비식품 카테고리 앵글)",
-      "added": "2026-09-22"
-    },
-    "https://www.newsway.co.kr/news/view?ud=2026092114400436369": {
-      "reason": "rule-excluded (fetch 실패·저신호, 동일사건 대체기사 수집됨)",
-      "added": "2026-09-22"
-    },
-    "https://news.nate.com/view/20260911n34101": {
-      "reason": "rule-excluded (재게시 애그리게이터·원문 미확인)",
-      "added": "2026-09-22"
-    },
-    "https://view.asiae.co.kr/article/2026091611515597512": {
-      "reason": "user-excluded (사용자 제외 — 형사사건 보도, 제품·정책 변화 없음)",
-      "added": "2026-09-22"
-    },
-    "https://about.doordash.com/en-us/news/doordash-costco-partnership": {
-      "reason": "user-excluded (사용자 제외 — 코스트코 제휴 확대 기사 기수집)",
-      "added": "2026-09-22"
-    },
-    "https://entrackr.com/news/zomato-swiggy-deliver-near-meituan-unit-economics-despite-22x-smaller-indian-market-12518269": {
-      "reason": "user-excluded (사용자 제외 — 애널리스트 유닛이코노믹스 분석)",
-      "added": "2026-09-22"
-    },
     "https://www.thefairnews.co.kr/news/articleView.html?idxno=88790": {
       "reason": "dup of 6cdbbaad (우아한테크콘퍼런스 2026 개최 동일 사건(이투데이 기수집))",
       "added": "2026-09-30"
@@ -1580,6 +1536,18 @@
     "https://www.nrn.com/restaurant-technology/the-10-biggest-restaurant-delivery-stories-of-2026": {
       "reason": "rule-excluded (연말 결산 재정리 기사, 새 사건 없음)",
       "added": "2026-12-21"
+    },
+    "https://zdnet.co.kr/view/?no=20261217151751": {
+      "reason": "dup of 5b35f658 (pre-dup 5b35f658 배민 사명 변경 같은 사건)",
+      "added": "2026-12-22"
+    },
+    "https://m.sedaily.com/article/20124735": {
+      "reason": "rule-excluded (연말 시즌 동향 해설, 기능 소식은 기존 수집분(예약주문·통합 장바구니) 재정리)",
+      "added": "2026-12-22"
+    },
+    "https://inc42.com/features/inside-swiggys-year-of-fighting-on-two-fronts/": {
+      "reason": "rule-excluded (연간 회고 기획, 손익·인사·감원 재정리 §4-5·7·26)",
+      "added": "2026-12-22"
     }
   },
   "stale_events": [

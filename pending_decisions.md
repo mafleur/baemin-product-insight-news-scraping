@@ -141,3 +141,6 @@
 
 ## 2026-12-21
 - [ ] 📝 화이트리스트 후보: Darden(Olive Garden) — Uber Eats 독점 배달 계약·이중 가격 표시(2026-12-18) → https://www.restaurantdive.com/news/olive-garden-darden-exclusivity-agreement-uber-price-transparency/886308/ — §4-21 화이트리스트에 넣으려면 `ADD` 표시
+
+## 2026-12-22
+- [ ] 🆕 신규 업체: Grubhub (메타 Muse 대화형 주문 연동) — 타겟 추가하려면 `ADD` 표시
